@@ -1,0 +1,75 @@
+.offices-section {
+  text-align: center;
+  padding: 60px 5%;
+  background-color: #f8f9fa;
+}
+
+.offices-section h1 {
+  color: #0070c9;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: start;
+}
+
+.offices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  justify-items: start;
+}
+
+.office-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 380px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.office-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.office-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.office-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.office-content h2 {
+  font-size: 1.2rem;
+  color: #0070c9;
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.flag {
+  font-size: 1.4rem;
+}
+
+.office-content p {
+  color: #444;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.office-link {
+  color: #0070c9;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.office-link:hover {
+  text-decoration: underline;
+}

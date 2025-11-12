@@ -1,0 +1,123 @@
+/* base reset for this component */
+.thinking-block {
+  padding: 100px 0;
+  background: #0f6cb3; /* blue background like reference */
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+/* reverse layout: image on left, text on right */
+.thinking-block-reverse .container {
+  flex-direction: row-reverse;
+}
+
+/* text block */
+.block {
+  max-width: 540px;
+  color: #ffffff;
+}
+
+.h3 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.block p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* link style */
+.btn-link {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* image */
+.image {
+  width: 540px;
+  max-width: 100%;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* animation base (hidden state) */
+.fade-left,
+.fade-right {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 800ms cubic-bezier(.2,.9,.2,1),
+              transform 800ms cubic-bezier(.2,.9,.2,1);
+  will-change: opacity, transform;
+}
+
+/* visible state */
+.fade-left.show,
+.fade-right.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* small horizontal offset for left/right to match "reveal from side" feel */
+.fade-left {
+  transform: translateX(-20px) translateY(20px);
+}
+.fade-left.show {
+  transform: translateX(0) translateY(0);
+}
+
+.fade-right {
+  transform: translateX(20px) translateY(20px);
+}
+.fade-right.show {
+  transform: translateX(0) translateY(0);
+}
+
+/* responsive */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column !important;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .thinking-block-reverse .container {
+    flex-direction: column;
+  }
+
+  .image {
+    margin-bottom: 34px;
+    width: 100%;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+  }
+
+  .h3 {
+    font-size: 32px;
+  }
+
+  .block {
+    max-width: 100%;
+  }
+}
